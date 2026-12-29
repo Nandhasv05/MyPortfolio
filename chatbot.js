@@ -26,8 +26,8 @@
       {
         icon: '🚀',
         title: 'Featured Projects',
-        desc: 'NammaQR, SquareNow & apps',
-        prompt: 'What projects has he worked on?'
+        desc: 'Latest SAP, ERP & web apps',
+        prompt: 'What are his latest projects?'
       },
       {
         icon: '🤝',
@@ -196,7 +196,7 @@
     });
 
     messagesContainer.appendChild(heroEl);
-    scrollToBottom();
+    messagesContainer.scrollTop = 0;
   }
 
   // --- Render Messages UI ---
@@ -246,7 +246,7 @@
     }
 
     rowEl.innerHTML = `
-      <div class="ai-bot-icon" aria-hidden="true"><i class="fa-solid fa-sparkles"></i></div>
+      <div class="ai-bot-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
       <div class="ai-bubble">
         ${parseMarkdown(markdownText)}
         ${ctaHTML}
@@ -255,12 +255,13 @@
 
     // Internal navigation on link click
     rowEl.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', () => {
+      anchor.addEventListener('click', (e) => {
         const targetId = anchor.getAttribute('href');
         const targetSection = document.querySelector(targetId);
         if (targetSection) {
           if (window.innerWidth <= 600) closeChat();
-          targetSection.scrollIntoView({ behavior: 'smooth' });
+          e.preventDefault();
+          targetSection.scrollIntoView({ behavior: document.documentElement.classList.contains('motion-off') ? 'auto' : 'smooth' });
         }
       });
     });
@@ -275,7 +276,7 @@
     typingRow.className = 'ai-row ai-row-bot';
     typingRow.id = 'ai-typing-row';
     typingRow.innerHTML = `
-      <div class="ai-bot-icon" aria-hidden="true"><i class="fa-solid fa-sparkles"></i></div>
+      <div class="ai-bot-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
       <div class="ai-bubble ai-typing-wrap">
         <span class="ai-typing-bar"></span>
         <span class="ai-typing-bar"></span>
@@ -394,16 +395,18 @@
   // --- Open / Close / Toggle Chat ---
   function openChat() {
     chatWindow.classList.add('open');
+    document.body.classList.add('chat-open');
     launcherBtn.classList.add('active');
     launcherBtn.setAttribute('aria-expanded', 'true');
     setTimeout(() => {
       chatInput.focus();
-      scrollToBottom();
+      if (chatHistory.length) scrollToBottom();
     }, 150);
   }
 
   function closeChat() {
     chatWindow.classList.remove('open');
+    document.body.classList.remove('chat-open');
     launcherBtn.classList.remove('active');
     launcherBtn.setAttribute('aria-expanded', 'false');
   }
@@ -430,7 +433,12 @@
   // --- Event Listeners ---
   launcherBtn.addEventListener('click', toggleChat);
   closeBtn.addEventListener('click', closeChat);
-  clearBtn.addEventListener('click', clearChat);
+  clearBtn.addEventListener('click', () => {
+    clearChat();
+    clearBtn.classList.remove('spinning');
+    void clearBtn.offsetWidth;
+    clearBtn.classList.add('spinning');
+  });
 
   // Auto-resize input
   chatInput.addEventListener('input', () => {

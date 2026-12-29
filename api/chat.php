@@ -139,10 +139,10 @@ VERIFIED PORTFOLIO KNOWLEDGE BASE:
 - Academic Performance: CGPA 7.5 / 10
 
 [TECHNICAL SKILLS]
-- Frontend: React.js, TypeScript, JavaScript (ES6+), Redux, HTML5, CSS3, Tailwind CSS, Bootstrap
+- Frontend: React.js, Next.js, TypeScript, JavaScript (ES6+), Redux, HTML5, CSS3, Tailwind CSS, Bootstrap
 - Mobile: React Native (Cross-platform for iOS and Android)
-- Backend: PHP, Node.js (actively learning and expanding), Express.js, REST APIs
-- Database: MySQL, SQL optimization
+- Backend: PHP, Laravel, SAP OData integration, Node.js (actively learning and expanding), Express.js, REST APIs
+- Database: MySQL, SQL Server, PostgreSQL, SQL optimization
 - Cloud & Deployment: AWS EC2, AWS S3, Docker, Nginx, PM2, Vercel, Netlify, SSL/HTTPS, CI/CD
 - Payment Gateways: Razorpay, CCAvenue, HDFC QR, ICICI payment flows
 - Tools & Version Control: Git, GitHub, Bitbucket, VS Code
@@ -156,8 +156,107 @@ VERIFIED PORTFOLIO KNOWLEDGE BASE:
 - Admin Portal: https://admin.buildnexdev.in/
 - Description: Nandha's independent development brand for building business websites, web applications, mobile applications, admin dashboards, REST APIs, payment integrations, cloud deployment, and maintenance.
 - Availability: Available for freelance projects, custom business websites, mobile apps, and full-time software engineering roles.
+- Growth services offered through BuildNexDev (https://buildnexdev.in/services):
+   - Digital Marketing: Google Ads, Meta Ads, Landing Pages, Ad Creatives, Lead Tracking, Analytics & Reporting
+   - SEO: SEO Audit, Keyword Research, On-Page SEO, Local SEO, Google Business Profile, Core Web Vitals, Content & Backlinks
+   - Social Media Handling: Content Calendar, Posts & Reels, Captions & Hashtags, Scheduling, Profile Optimisation, Insights & Reports
+   - Community Management: Comment & DM Replies, Group Moderation, Engagement Campaigns, Influencer & UGC, Reputation Care
+   - Photography & Content: Product Shoots, Food Photography, Brand Portraits, Event Coverage, Retouching, Reels & Video
+   - AI & WhatsApp Automation: AI Chatbots, WhatsApp Broadcasts, Email Marketing, CRM Follow-ups, Workflow Automation
 
-[SELECTED PROJECTS]
+[LATEST PROJECTS - featured products first]
+- Chit Fund ERP (Freelance - BuildNexDev)
+   - Type: ERP, Website
+   - Tech: React, TypeScript, Redux, Node.js, MySQL
+   - Summary: Chit fund ERP (Chit Solution) that brings members, chit groups, auctions, collections, and accounts into one secure workspace, paired with a public website.
+   - Work: Member, chit group, and enrollment management; Auction and bidding workflows; Collections, receipts, cheques, and agent commissions; Accounts and vouchers with business reports; Legal case files, HR, and payroll modules; Role-based access and a public website with plans and a calculator
+   - URL: https://chitcare.buildnexdev.in/login
+- Buildnex Studio (Freelance - BuildNexDev)
+   - Type: SaaS, PWA
+   - Tech: React, TypeScript, Node.js, AI Face Match
+   - Summary: Multi-tenant photography studio platform for managing events and delivering photos live through QR galleries, AI face matching, and client proofing.
+   - Work: Studio management, bookings, and expense tracking; Event galleries shared instantly with QR codes; AI face matching so guests can find their photos; Client proofing, approvals, and photo delivery; Print orders with one login for the whole studio team
+   - URL: https://studio.buildnexdev.in/login
+- BuildNex ShopOS POS (Freelance - BuildNexDev)
+   - Type: POS, E-commerce, Admin Panel
+   - Tech: React, TypeScript, Redux, Node.js
+   - Summary: Multi-store retail platform that combines point-of-sale billing, inventory, customer management, finance, and an online storefront in one panel.
+   - Work: Built POS screens for billing, held bills, returns, exchanges, and end-of-day; Catalog, stock, supplier, and warehouse management; CRM features including loyalty, memberships, and gift cards; Finance modules for accounts, expenses, and ledgers; Online storefront with cart, wishlist, checkout, and order admin
+   - URL: https://pos.buildnexdev.in/login
+- SAP Insight Reports (Professional - Evolv Clothing)
+   - Type: Reporting Portal
+   - Tech: PHP, SAP OData, JavaScript, Nginx
+   - Summary: Internal reporting portal that brings SAP sales, fabric, trims, procurement, production, and purchase order data into one searchable workspace, with costing validation workflows.
+   - Work: Integrated SAP OData services for sales, procurement, and production reports; Built fabric, trims, and purchase order reporting modules; Worked on purchase order costing validation and approval workflows; Added saved table preferences, access control, and audit logs; Improved reporting performance and data loading
+   - URL: Not public
+- Visitor Management (Professional - Evolv Clothing)
+   - Type: Internal Web App
+   - Tech: Laravel, PHP, SQL Server, REST APIs
+   - Summary: Visitor management system covering pre-registration, approvals, check-in and check-out, visitor passes, and customer visit tracking.
+   - Work: Visitor registration and pre-registration flows; Approval, check-in, check-out, and visitor pass handling; Dashboard statistics, notifications, and audit logs; Visitor reports with CSV export; Customer visit tracking module
+   - URL: Not public
+- BOM Master ERP (Professional - Evolv Clothing)
+   - Type: Enterprise Web App
+   - Tech: Next.js, TypeScript, Laravel, PostgreSQL
+   - Summary: Modern bill of materials application that replaces a legacy master-data tool, with dedicated modules for finished goods, fabric, trims, variants, and master codes.
+   - Work: Rebuilt a legacy BOM master tool as a modern web application; Finished goods, fabric, trims, variants, and master code modules; Validated forms and data tables with React Hook Form, Zod, and TanStack; Laravel REST API with read-only access to legacy master data; Role-restricted access and company portal sign-in
+   - URL: Not public
+- WorkBoard (Professional - Evolv Clothing)
+   - Type: Internal Web App
+   - Tech: React, TypeScript, Node.js, SQL Server
+   - Summary: Team task management tool with drag-and-drop boards, automations, templates, and calendar, table, and dashboard views.
+   - Work: Drag-and-drop kanban boards, lists, and cards; Checklists, labels, custom fields, and card templates; Board, calendar, table, and dashboard views; Automation rules and member access controls; Express REST API backed by SQL Server
+   - URL: Not public
+- AI Sales Assistant (Professional - Evolv Clothing)
+   - Type: AI Chat, Internal Web App
+   - Tech: React, TypeScript, Node.js, LLM Tool Calling
+   - Summary: Conversational business assistant that answers questions about sales, utilization, and bookings using approved tools over company data, with charts and exportable results.
+   - Work: Chat interface with metrics, charts, and result views; LLM planner that calls only approved business tools; Sales analytics with access-aware data queries; Date-range handling, exports, and audit logging
+   - URL: Not public
+- zCost Sales Costing (Professional - Evolv Clothing)
+   - Type: Internal Web App
+   - Tech: PHP, JavaScript, SAP OData, Bootstrap
+   - Summary: Sales costing application for creating and maintaining quotation cost sheets covering fabric, trims, packing, and overheads, connected to SAP.
+   - Work: Create costing sheets for quotations and sales orders; Copy costing from a reference sales order; Edit fabric, trims, and pricing on existing quotations; Review, lock, and approve cost sheets; SAP integration and an audit trail of saved changes
+   - URL: Not public
+- Meeting Room Booking (Professional - Evolv Clothing)
+   - Type: Internal Web App, Display Screens
+   - Tech: React, TypeScript, Node.js, Socket.IO
+   - Summary: Conference hall and meeting room booking system with an interactive calendar, real-time availability, events, and live display screens.
+   - Work: Calendar-based booking with availability checks; Real-time updates over Socket.IO; Hall, facility, event, and department management; Role-based permissions and portal single sign-on; Live display screens, reports, and audit logs
+   - URL: Not public
+- SAP KPI Dashboard (Professional - Evolv Clothing)
+   - Type: Web Dashboard
+   - Tech: PHP, SAP OData, JavaScript, MVC
+   - Summary: Operational KPI dashboard that pulls live SAP data into focused views for sales orders, quotations, customers, materials, procurement, and bills of materials.
+   - Work: Structured the application with a PHP MVC architecture; Connected each module to SAP OData services; Sales order, quotation, and customer dashboards; Material, procurement, and BOM dashboards
+   - URL: Not public
+- DAV Civil Services Portal (Independent)
+   - Type: Website, Portal UI
+   - Tech: React, TypeScript, Vite, Recharts
+   - Summary: Multi-page website and portal interface for a civil services residential programme, with admissions, online applications, and dashboards for admins, staff, and students.
+   - Work: Public pages for academics, admissions, faculty, alumni, and news; Online application and application tracking screens; Separate admin, staff, and student dashboards; Chart-driven summaries with Recharts
+   - URL: Not public
+- Evolv Operations Dashboard (Professional - Evolv Clothing)
+   - Type: Web Dashboard
+   - Tech: PHP, MVC, MySQL
+   - Summary: Centralized apparel operations dashboard for monitoring sales, customers, inventory, materials, and production.
+   - Work: Set up a PHP MVC structure with central routing; Dashboard, sales, and customer modules; Inventory, materials, and production modules; Operational reporting views
+   - URL: Not public
+- Vehicle Dealership Website (Independent)
+   - Type: Website, Admin Panel
+   - Tech: Laravel, Blade, MySQL, Bootstrap
+   - Summary: Responsive car dealership website based on a reference design, with a database-driven model showroom managed from an authenticated admin panel.
+   - Work: Built the responsive public site with Blade and Bootstrap; Database-driven model showroom; Admin CRUD for showroom models behind authentication; API endpoints for showroom data
+   - URL: https://github.com/Nandhasv05/vehicle_dealership-_website
+- ChitCare & RD Fund (Professional - Dhanalakshmi Srinivasan Chit Funds)
+   - Type: Enterprise Web App
+   - Tech: React, TypeScript, Node.js, PHP, MySQL
+   - Summary: Financial management applications for chit fund and recurring deposit operations, covering members, agents, branches, collections, dues, and reporting.
+   - Work: Branch, zone, agent, and staff management modules; Dues tracking and operational dashboards; Business reports and a configurable report builder; Excel and PDF exports; JWT-secured APIs and PHP-based RD fund modules
+   - URL: Not public
+
+[EARLIER PROJECTS]
 1. SquareNow (Professional - Kapiital Kapslock)
    - Type: Digital platform (Web & Mobile App)
    - Tech: React, React Native, REST APIs
@@ -234,6 +333,34 @@ function getVerifiedFallbackAnswer($query) {
         ];
     }
 
+    if (preg_match('/marketing|\\bseo\\b|social media|google ads|meta ads|community management|whatsapp automation|search engine optimi/i', $q)) {
+        return ['text' => "**Digital Marketing & SEO services** offered through **BuildNexDev**:\n\n* **Digital Marketing**: Google Ads, Meta Ads, Landing Pages, Ad Creatives, Lead Tracking, Analytics & Reporting\n* **SEO**: SEO Audit, Keyword Research, On-Page SEO, Local SEO, Google Business Profile, Core Web Vitals, Content & Backlinks\n* **Social Media Handling**: Content Calendar, Posts & Reels, Captions & Hashtags, Scheduling, Profile Optimisation, Insights & Reports\n* **Community Management**: Comment & DM Replies, Group Moderation, Engagement Campaigns, Influencer & UGC, Reputation Care\n* **Photography & Content**: Product Shoots, Food Photography, Brand Portraits, Event Coverage, Retouching, Reels & Video\n* **AI & WhatsApp Automation**: AI Chatbots, WhatsApp Broadcasts, Email Marketing, CRM Follow-ups, Workflow Automation\n\n[See all services](https://buildnexdev.in/services)", 'cta' => ['type' => 'contact', 'label' => 'Discuss Your Goals', 'href' => '#contact', 'icon' => 'fa-solid fa-paper-plane']];
+    }
+
+    // Questions about a specific recent project
+    $recentProjects = [
+        ['/^(?!.*(dhanalakshmi|srinivasan|chit ?care|experience|work(ed|ing)? (at|in)|job)).*(chit ?solution|chit ?fund)/i', "**Chit Fund ERP** (BuildNexDev)\n\nChit fund ERP (Chit Solution) that brings members, chit groups, auctions, collections, and accounts into one secure workspace, paired with a public website.\n\n* Member, chit group, and enrollment management\n* Auction and bidding workflows\n* Collections, receipts, cheques, and agent commissions\n* Accounts and vouchers with business reports\n* Legal case files, HR, and payroll modules\n* Role-based access and a public website with plans and a calculator\n\n**Tech**: React, TypeScript, Redux, Node.js, MySQL\n\n[Open Live App](https://chitcare.buildnexdev.in/login)"],
+        ['/(?<!visual )\\bstudio\\b(?! code)|face match|qr galler/i', "**Buildnex Studio** (BuildNexDev)\n\nMulti-tenant photography studio platform for managing events and delivering photos live through QR galleries, AI face matching, and client proofing.\n\n* Studio management, bookings, and expense tracking\n* Event galleries shared instantly with QR codes\n* AI face matching so guests can find their photos\n* Client proofing, approvals, and photo delivery\n* Print orders with one login for the whole studio team\n\n**Tech**: React, TypeScript, Node.js, AI Face Match\n\n[Open Live App](https://studio.buildnexdev.in/login)"],
+        ['/sap (insight|reports?)/i', "**SAP Insight Reports** (Evolv Clothing)\n\nInternal reporting portal that brings SAP sales, fabric, trims, procurement, production, and purchase order data into one searchable workspace, with costing validation workflows.\n\n* Integrated SAP OData services for sales, procurement, and production reports\n* Built fabric, trims, and purchase order reporting modules\n* Worked on purchase order costing validation and approval workflows\n* Added saved table preferences, access control, and audit logs\n* Improved reporting performance and data loading\n\n**Tech**: PHP, SAP OData, JavaScript, Nginx"],
+        ['/visitor|vistor/i', "**Visitor Management** (Evolv Clothing)\n\nVisitor management system covering pre-registration, approvals, check-in and check-out, visitor passes, and customer visit tracking.\n\n* Visitor registration and pre-registration flows\n* Approval, check-in, check-out, and visitor pass handling\n* Dashboard statistics, notifications, and audit logs\n* Visitor reports with CSV export\n* Customer visit tracking module\n\n**Tech**: Laravel, PHP, SQL Server, REST APIs"],
+        ['/shop ?os|rajathra|\\bpos\\b|point of sale/i', "**BuildNex ShopOS POS** (BuildNexDev)\n\nMulti-store retail platform that combines point-of-sale billing, inventory, customer management, finance, and an online storefront in one panel.\n\n* Built POS screens for billing, held bills, returns, exchanges, and end-of-day\n* Catalog, stock, supplier, and warehouse management\n* CRM features including loyalty, memberships, and gift cards\n* Finance modules for accounts, expenses, and ledgers\n* Online storefront with cart, wishlist, checkout, and order admin\n\n**Tech**: React, TypeScript, Redux, Node.js\n\n[Open Live App](https://pos.buildnexdev.in/login)"],
+        ['/\\bbom\\b|bill of materials/i', "**BOM Master ERP** (Evolv Clothing)\n\nModern bill of materials application that replaces a legacy master-data tool, with dedicated modules for finished goods, fabric, trims, variants, and master codes.\n\n* Rebuilt a legacy BOM master tool as a modern web application\n* Finished goods, fabric, trims, variants, and master code modules\n* Validated forms and data tables with React Hook Form, Zod, and TanStack\n* Laravel REST API with read-only access to legacy master data\n* Role-restricted access and company portal sign-in\n\n**Tech**: Next.js, TypeScript, Laravel, PostgreSQL"],
+        ['/work ?board/i', "**WorkBoard** (Evolv Clothing)\n\nTeam task management tool with drag-and-drop boards, automations, templates, and calendar, table, and dashboard views.\n\n* Drag-and-drop kanban boards, lists, and cards\n* Checklists, labels, custom fields, and card templates\n* Board, calendar, table, and dashboard views\n* Automation rules and member access controls\n* Express REST API backed by SQL Server\n\n**Tech**: React, TypeScript, Node.js, SQL Server"],
+        ['/sales assistant|ai (sales )?assistant project|ai chatbot project|has he (built|worked).*(ai|chatbot)/i', "**AI Sales Assistant** (Evolv Clothing)\n\nConversational business assistant that answers questions about sales, utilization, and bookings using approved tools over company data, with charts and exportable results.\n\n* Chat interface with metrics, charts, and result views\n* LLM planner that calls only approved business tools\n* Sales analytics with access-aware data queries\n* Date-range handling, exports, and audit logging\n\n**Tech**: React, TypeScript, Node.js, LLM Tool Calling"],
+        ['/z ?cost|sales costing/i', "**zCost Sales Costing** (Evolv Clothing)\n\nSales costing application for creating and maintaining quotation cost sheets covering fabric, trims, packing, and overheads, connected to SAP.\n\n* Create costing sheets for quotations and sales orders\n* Copy costing from a reference sales order\n* Edit fabric, trims, and pricing on existing quotations\n* Review, lock, and approve cost sheets\n* SAP integration and an audit trail of saved changes\n\n**Tech**: PHP, JavaScript, SAP OData, Bootstrap"],
+        ['/meeting ?(room|hall)|conference/i', "**Meeting Room Booking** (Evolv Clothing)\n\nConference hall and meeting room booking system with an interactive calendar, real-time availability, events, and live display screens.\n\n* Calendar-based booking with availability checks\n* Real-time updates over Socket.IO\n* Hall, facility, event, and department management\n* Role-based permissions and portal single sign-on\n* Live display screens, reports, and audit logs\n\n**Tech**: React, TypeScript, Node.js, Socket.IO"],
+        ['/\\bkpis?\\b/i', "**SAP KPI Dashboard** (Evolv Clothing)\n\nOperational KPI dashboard that pulls live SAP data into focused views for sales orders, quotations, customers, materials, procurement, and bills of materials.\n\n* Structured the application with a PHP MVC architecture\n* Connected each module to SAP OData services\n* Sales order, quotation, and customer dashboards\n* Material, procurement, and BOM dashboards\n\n**Tech**: PHP, SAP OData, JavaScript, MVC"],
+        ['/\\bdav\\b|civil services/i', "**DAV Civil Services Portal** (Independent)\n\nMulti-page website and portal interface for a civil services residential programme, with admissions, online applications, and dashboards for admins, staff, and students.\n\n* Public pages for academics, admissions, faculty, alumni, and news\n* Online application and application tracking screens\n* Separate admin, staff, and student dashboards\n* Chart-driven summaries with Recharts\n\n**Tech**: React, TypeScript, Vite, Recharts"],
+        ['/operations dashboard|evolv (clothing )?(operations|dashboard|project)\\b/i', "**Evolv Operations Dashboard** (Evolv Clothing)\n\nCentralized apparel operations dashboard for monitoring sales, customers, inventory, materials, and production.\n\n* Set up a PHP MVC structure with central routing\n* Dashboard, sales, and customer modules\n* Inventory, materials, and production modules\n* Operational reporting views\n\n**Tech**: PHP, MVC, MySQL"],
+        ['/dealership|vehicle/i', "**Vehicle Dealership Website** (Independent)\n\nResponsive car dealership website based on a reference design, with a database-driven model showroom managed from an authenticated admin panel.\n\n* Built the responsive public site with Blade and Bootstrap\n* Database-driven model showroom\n* Admin CRUD for showroom models behind authentication\n* API endpoints for showroom data\n\n**Tech**: Laravel, Blade, MySQL, Bootstrap\n\n[View on GitHub](https://github.com/Nandhasv05/vehicle_dealership-_website)"],
+        ['/chit ?care|rd fund|(dhanalakshmi|srinivasan).*project|project.*(dhanalakshmi|srinivasan)/i', "**ChitCare & RD Fund** (Dhanalakshmi Srinivasan Chit Funds)\n\nFinancial management applications for chit fund and recurring deposit operations, covering members, agents, branches, collections, dues, and reporting.\n\n* Branch, zone, agent, and staff management modules\n* Dues tracking and operational dashboards\n* Business reports and a configurable report builder\n* Excel and PDF exports\n* JWT-secured APIs and PHP-based RD fund modules\n\n**Tech**: React, TypeScript, Node.js, PHP, MySQL"],
+    ];
+    foreach ($recentProjects as $recent) {
+        if (preg_match($recent[0], $q)) {
+            return ['text' => $recent[1], 'cta' => ['type' => 'projects', 'label' => 'View Project Details', 'href' => '#projects', 'icon' => 'fa-solid fa-laptop-code']];
+        }
+    }
+
     // Question 1: Who is Nandha Kumar?
     if (preg_match('/who (is|are) (nandha|nandhakumar|he)/i', $q) || preg_match('/about (nandha|nandhakumar|him|profile)/i', $q) || preg_match('/intro|biography/i', $q)) {
         return [
@@ -251,13 +378,13 @@ function getVerifiedFallbackAnswer($query) {
     }
 
     // Question 2: Technologies / Skills
-    if (preg_match('/(tech|technolog|stack|skill|language|framework|tool)/i', $q) && !preg_match('/react/i', $q) && !preg_match('/mobile/i', $q)) {
+    if (preg_match('/(tech|technolog|stack|skill|language|framework|tool)/i', $q) && !preg_match('/react/i', $q) && !preg_match('/mobile/i', $q) && !preg_match('/latest|recent/i', $q)) {
         return [
             'text' => "Here is a breakdown of Nandha Kumar's verified technical skills:\n\n" .
-                      "* **Frontend**: React.js, TypeScript, JavaScript (ES6+), Redux, HTML5, CSS3, Tailwind CSS, Bootstrap\n" .
+                      "* **Frontend**: React.js, Next.js, TypeScript, JavaScript (ES6+), Redux, HTML5, CSS3, Tailwind CSS, Bootstrap\n" .
                       "* **Mobile**: React Native (cross-platform iOS & Android)\n" .
-                      "* **Backend**: PHP, Node.js (actively learning), Express.js, RESTful APIs\n" .
-                      "* **Databases**: MySQL, SQL performance & indexing\n" .
+                      "* **Backend**: PHP, Laravel, SAP OData, Node.js (actively learning), Express.js, RESTful APIs\n" .
+                      "* **Databases**: MySQL, SQL Server, PostgreSQL, SQL performance & indexing\n" .
                       "* **Cloud & Deployment**: AWS EC2, AWS S3, Docker, Nginx, PM2, Vercel, Netlify, CI/CD, SSL/HTTPS\n" .
                       "* **Integrations**: Razorpay, CCAvenue, HDFC QR, ICICI Payment flows, Git, GitHub, Bitbucket",
             'cta' => [
@@ -270,13 +397,13 @@ function getVerifiedFallbackAnswer($query) {
     }
 
     // Question 3: Years of Experience / Career
-    if (preg_match('/(how many years|experience|career|history|company|work history|where does (he|nandha|nandhakumar) work|where (is )?(he|nandha) working|working now|current job|current role|current company|evolv|dhanalakshmi)/i', $q)) {
+    if (preg_match('/(how many years|experience|career|history|company|work history|where does (he|nandha|nandhakumar) work|where (is )?(he|nandha) working|working now|current job|current role|current company|evolv|dhanalakshmi)/i', $q) && !preg_match('/projects|what did he build/i', $q)) {
         return [
             'text' => "Nandha Kumar has **2+ years of professional experience** in software engineering:\n\n" .
                       "1. **Evolv Clothing** (Aug 2026 – Present)\n" .
                       "   * *Role*: Software Developer\n" .
                       "   * *Company Website*: [evolvclothing.com](https://www.evolvclothing.com/)\n" .
-                      "   * *Focus*: Web applications, digital platforms, REST APIs, and application enhancements.\n\n" .
+                      "   * *Focus*: SAP-integrated reporting and KPI dashboards, costing, visitor management, BOM, task management, and meeting room apps.\n\n" .
                       "2. **Dhanalakshmi Srinivasan Chit Funds (P) Ltd** (Jul 2026 – Aug 2026)\n" .
                       "   * *Role*: Software Developer (Completed on Aug 24, 2026)\n" .
                       "   * *Focus*: Enterprise financial web apps, React.js, TypeScript, PHP, MySQL, CRUD modules, agent management, query optimization, and reporting.\n\n" .
@@ -298,9 +425,10 @@ function getVerifiedFallbackAnswer($query) {
     }
 
     // Question 4: Projects
-    if (preg_match('/(what projects|project|work did he build|apps built|portfolio projects)/i', $q)) {
+    if (preg_match('/(what projects|project|work did he build|apps built|latest work|recent work)/i', $q)) {
         return [
-            'text' => "Nandha has worked on notable production and freelance projects:\n\n" .
+            'text' => "Here are Nandha's latest and earlier projects:\n\n" .
+                  "**Featured Products (BuildNexDev):**\n* **Chit Fund ERP**: Members, auctions, collections and accounts ([chitcare.buildnexdev.in](https://chitcare.buildnexdev.in/login))\n* **Buildnex Studio**: QR galleries and AI face match ([studio.buildnexdev.in](https://studio.buildnexdev.in/login))\n* **BuildNex ShopOS POS**: Billing, inventory and online store ([pos.buildnexdev.in](https://pos.buildnexdev.in/login))\n\n**Latest Work (Evolv Clothing):**\n* **SAP Insight Reports**: SAP sales, fabric, trims and PO reporting (PHP, SAP OData, JavaScript)\n* **Visitor Management**: Visitor approvals, passes and tracking (Laravel, PHP, SQL Server)\n* **BOM Master ERP**: Modern BOM master data app (Next.js, TypeScript, Laravel)\n* **WorkBoard**: Team boards and task management (React, TypeScript, Node.js)\n* **AI Sales Assistant**: AI chat over business data (React, TypeScript, Node.js)\n* **zCost Sales Costing**: Quotation cost sheets (PHP, JavaScript, SAP OData)\n* **Meeting Room Booking**: Real-time hall booking (React, TypeScript, Node.js)\n* **SAP KPI Dashboard**: Live operational KPIs (PHP, SAP OData, JavaScript)\n* **Evolv Operations Dashboard**: Apparel operations dashboard (PHP, MVC, MySQL)\n\n**Dhanalakshmi Srinivasan Chit Funds:**\n* **ChitCare & RD Fund**: Chit fund and RD management (React, TypeScript, Node.js)\n\n" .
                       "**Professional Work (Kapiital Kapslock):**\n" .
                       "* **SquareNow**: Digital platform for web & mobile ([auto.squarenow.in](https://auto.squarenow.in/))\n" .
                       "* **GetItNow**: Web & mobile application ecosystem ([gcb.getitnow.digital](https://gcb.getitnow.digital/))\n" .
@@ -311,7 +439,7 @@ function getVerifiedFallbackAnswer($query) {
                       "* **NammaQR**: Restaurant QR digital ordering, billing & management SaaS\n" .
                       "* **Sai Builders**: Responsive construction business website ([saibuilder.in](https://saibuilder.in/))\n" .
                       "* **Smart Research Solution (SRS)**: Academic research website ([srsolution.org.in](https://srsolution.org.in/))\n" .
-                      "* **BuildNexDev Admin Panel**: Operations management platform ([admin.buildnexdev.in](https://admin.buildnexdev.in/))",
+                      "* **BuildNexDev Admin Panel**: Operations management platform ([admin.buildnexdev.in](https://admin.buildnexdev.in/))\n\n**Independent Projects:**\n* **DAV Civil Services Portal** (React, TypeScript, Vite)\n* **Vehicle Dealership Website** (Laravel, Blade, MySQL)",
             'cta' => [
                 'type' => 'projects',
                 'label' => 'View Project Details',
@@ -341,7 +469,7 @@ function getVerifiedFallbackAnswer($query) {
         return [
             'text' => "**Yes, Nandha is actively available for freelance work and new software development opportunities!**\n\n" .
                       "Through **BuildNexDev**, he provides end-to-end development services for businesses and individuals, including:\n" .
-                      "* 🌐 Custom Business Websites\n" .
+                      "* 🌐 Custom Business Websites\n* 📈 Digital Marketing, SEO & Social Media\n" .
                       "* 💻 Full-Stack Web Applications (React + PHP/Node + MySQL)\n" .
                       "* 📱 Mobile Applications (React Native)\n" .
                       "* 🛠️ Administrative Dashboards & CRM Portals\n" .
@@ -434,7 +562,7 @@ function getVerifiedFallbackAnswer($query) {
             'text' => "**BuildNexDev** is Nandha Kumar's independent software development brand and initiative.\n\n" .
                       "* **Official Website**: [buildnexdev.in](https://buildnexdev.in/)\n" .
                       "* **Admin Portal**: [admin.buildnexdev.in](https://admin.buildnexdev.in/)\n" .
-                      "* **Services**: Business websites, custom web apps, mobile apps, admin dashboards, REST APIs, and digital products (such as NammaQR).\n\n" .
+                      "* **Services**: Business websites, custom web apps, mobile apps, admin dashboards, REST APIs, digital marketing, SEO, social media, and digital products (such as Chit Fund ERP, Buildnex Studio, BuildNex ShopOS, and NammaQR).\n\n" .
                       "Through BuildNexDev, Nandha works directly with clients to turn business requirements into fast, modern, and reliable digital applications.",
             'cta' => [
                 'type' => 'link',

@@ -116,6 +116,10 @@ The portfolio showcases experience with technologies such as:
 
 # 🚀 Featured Projects
 
+* [**Chit Fund ERP**](https://chitcare.buildnexdev.in/login): Members, chit groups, auctions, collections and accounts (React, TypeScript, Node.js, MySQL).
+* [**Buildnex Studio**](https://studio.buildnexdev.in/login): Photography SaaS with QR galleries and AI face matching (React, TypeScript, Node.js).
+* [**BuildNex ShopOS POS**](https://pos.buildnexdev.in/login): Multi-store billing, inventory, CRM and online store (React, TypeScript, Node.js).
+
 ## 🍽️ NammaQR
 
 Restaurant management and digital ordering SaaS platform.
@@ -161,7 +165,7 @@ Custom administrative dashboards for managing business operations and applicatio
 
 # 💼 Freelance — BuildNexDev
 
-Alongside my software development career, I work on freelance projects through **BuildNexDev**.
+Alongside my software development career, I work on freelance projects through **BuildNexDev**. BuildNexDev also offers digital marketing, SEO, social media handling, community management, photography and AI & WhatsApp automation.
 
 ### 🌐 Website
 
@@ -244,10 +248,18 @@ MyPortfolio/
 │   ├── Icons
 │   └── Fonts
 │
+├── api/
+│   └── chat.php
+├── netlify/
+│   └── functions/chat.js
+│
 ├── index.html
 ├── style.css
+├── animations.css
 ├── media.css
 ├── script.js
+├── chatbot.css
+├── chatbot.js
 ├── swiper-bundle.min.css
 ├── swiper-bundle.min.js
 └── README.md
@@ -305,13 +317,12 @@ nandhakumarsvdev.netlify.app
 # 📈 Future Improvements
 
 * [ ] Add blog section
-* [ ] Add project case studies
-* [ ] Add dark / light mode
-* [ ] Add contact form
-* [ ] Add animations
-* [ ] Add project filtering
-* [ ] Add downloadable resume
-* [ ] Improve accessibility
+* [x] Add project case studies
+* [ ] Connect contact form (add a Web3Forms access key in `index.html`; until then it opens the visitor's email app)
+* [x] Add animations
+* [x] Add project filtering
+* [x] Add downloadable resume
+* [x] Improve accessibility
 * [ ] Improve SEO
 * [ ] Add Google Analytics
 
